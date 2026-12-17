@@ -51,10 +51,11 @@ public class Patient {
     @Enumerated(EnumType.STRING)
     private BloodGroup bloodGroup;
 
-    @OneToOne
+    @OneToOne(cascade = {CascadeType.MERGE, CascadeType.PERSIST})
     @JoinColumn(name = "patient_insurance_id", nullable = false)
     private Insurance insurance;
 
     @OneToMany(mappedBy = "patient")
+    @ToString.Exclude
     private List<Appointment> appointments;
 }
