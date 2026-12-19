@@ -1,4 +1,7 @@
 package com.example.springDataJpa.entity.type;
 
-public class RoleType {
+public enum RoleType {
+    ADMIN,
+    DOCTOR,
+    PATIENT
 }

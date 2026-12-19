@@ -1,9 +1,9 @@
 package com.example.springDataJpa;
 
-
 import com.example.springDataJpa.entity.Appointment;
 import com.example.springDataJpa.entity.Insurance;
 import com.example.springDataJpa.entity.Patient;
+import com.example.springDataJpa.service.AppointmentService;
 import com.example.springDataJpa.service.InsuranceService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -18,8 +18,8 @@ public class InsuranceTests {
     @Autowired
     private InsuranceService insuranceService;
 
-    //@Autowired
-    //private AppointmentService appointmentService;
+    @Autowired
+    private AppointmentService appointmentService;
 
     @Test
     public void testInsurance() {
